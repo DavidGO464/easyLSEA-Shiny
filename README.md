@@ -1,3 +1,5 @@
+<img src="www/logo.png" align="right" width="105" alt="easyLSEA logo">
+
 # easyLSEA Shiny
 
 Explore lipid set enrichment and fatty acyl chain patterns in a bilingual Shiny interface. The [easyLSEA R package](https://github.com/DavidGO464/easyLSEA) runs the statistical analysis. This repository contains the app (UI11), which requires **easyLSEA 0.3.1**.
@@ -17,6 +19,16 @@ Select **Synthetic samples** and click **Run analysis**. The example contains 60
 - **Distribution** can highlight every set passing KS, every set passing fgsea, or their intersection. Highlighting leaves primary calls unchanged.
 - **Chain plots** can filter displayed cells by cumulative frequency or relative signal. Cell means use equal weights per chain occurrence by default. Heatmap colors describe changes in the parent lipids.
 - **R code** provides the analysis call and a ZIP with prepared inputs and session information. Use **Export** for customized figures.
+
+## Example plots
+
+![TG and Cer chain heatmaps from simulated samples](docs/tg-cer.png)
+
+**Chain coverage.** Each panel retains at least 95% of the relative signal attributed to chain occurrences in that class. The cell color shows the mean log2 fold change. All observations remain in the analysis.
+
+![Distributions of log2 fold changes by lipid class with KS highlighting](docs/distribution-ks.png)
+
+**Lipid classes.** In Example 1 the boxes highlight all classes passing KS at FDR < 0.05. The primary test is fgsea. LPE passes KS alone, as shown by its blue points.
 
 ## Run locally
 
@@ -55,7 +67,7 @@ Para repetir el análisis, descarga **Código y datos** desde **Código R** y ej
 ## Citation and credits
 
 - David Guardamino Ojeda. [easyLSEA](https://doi.org/10.32614/CRAN.package.easyLSEA).
-- Examples 1 and 2 are differential results from the murine serum dataset distributed with [lipidr](https://bioconductor.org/packages/lipidr/). See [Mohamed, Molendijk & Hill (2020)](https://doi.org/10.1021/acs.jproteome.0c00082). The sample matrix under Synthetic samples is simulated separately.
+- Examples 1 and 2 are differential results from the murine serum dataset distributed with [lipidr](https://bioconductor.org/packages/lipidr/). See [Mohamed, Molendijk & Hill (2020)](https://doi.org/10.1021/acs.jproteome.0c00082). The app reads both contrast tables from the installed easyLSEA package at full precision. See the [data preparation script](https://github.com/DavidGO464/easyLSEA/blob/20a77dfafd2ff6ae05d1fb7ddde8710ba4b0303c/data-raw/lipidr_examples.R). The sample matrix under Synthetic samples is simulated separately.
 - [CAMERA](https://doi.org/10.1093/nar/gks461) and [limma](https://doi.org/10.1093/nar/gkv007).
 
 The application code is distributed under the [MIT License](LICENSE). See the license for the lipidr attribution. The flag icons and Inter font retain their [flag-icons](www/flags-license.txt) and [font](www/inter-license.txt) notices.
