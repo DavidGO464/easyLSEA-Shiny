@@ -1,10 +1,12 @@
-<img src="www/logo.png" align="right" width="105" alt="easyLSEA logo">
+<p align="center">
+  <img src="www/logo.png" width="128" alt="easyLSEA">
+</p>
 
-# easyLSEA Shiny
+<h1 align="center">easyLSEA Shiny</h1>
 
 Explore lipid set enrichment and fatty acyl chain patterns in a bilingual Shiny interface. The [easyLSEA R package](https://github.com/DavidGO464/easyLSEA) runs the statistical analysis. This repository contains the app (UI11), which requires **easyLSEA 0.3.1**.
 
-[Package on CRAN](https://cran.r-project.org/package=easyLSEA) · [Report an app issue](https://github.com/DavidGO464/easyLSEA-Shiny/issues) · [Español](#inicio-rápido)
+[Package on CRAN](https://cran.r-project.org/package=easyLSEA) · [Report an app issue](https://github.com/DavidGO464/easyLSEA-Shiny/issues) · [Guía en español](docs/inicio-rapido.md)
 
 ## Try the app
 
@@ -57,12 +59,6 @@ shiny::runApp(".", launch.browser = TRUE)
 Use the templates under **My samples** for the abundance matrix and metadata. Sample names must match across files. The two group labels must match the case and reference settings. Choose your language before starting because switching languages resets the session.
 
 **Privacy.** Use a local session for restricted data. Downloaded analysis bundles contain the input data. Keep them private and use synthetic examples when reporting issues.
-
-## Inicio rápido
-
-Instala las dependencias y ejecuta el código anterior desde la carpeta que contiene `app.R`. Selecciona **Español** antes de comenzar. En **Datos**, elige **Muestras simuladas** y pulsa **Ejecutar análisis**. Consulta las tablas en **Resultados LSEA**, las tendencias en **Estructura y QC** y las figuras en **Gráficos de cadena**.
-
-Para repetir el análisis, descarga **Código y datos** desde **Código R** y ejecuta `reproduce.R` en la carpeta extraída. El ZIP contiene tus datos de entrada. Consérvalo en privado.
 
 ## Citation and credits
 
